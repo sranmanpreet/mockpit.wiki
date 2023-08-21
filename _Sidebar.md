@@ -4,7 +4,7 @@
 - [Setting up the Mockpit](https://github.com/sranmanpreet/mockpit/wiki/Setting-up-Mockpit)
   - [Native Installation](https://github.com/sranmanpreet/mockpit/wiki/Setup-Mockpit-natively)
   - [Docker Installation](https://github.com/sranmanpreet/mockpit/wiki/Setup-Mockpit-via-Docker)
-  - [Docker Compose Installation](https://github.com/sranmanpreet/mockpit/wiki/Setup-Mockpit-via-Docker)
+  - [Docker Compose Installation](https://github.com/sranmanpreet/mockpit/wiki/Setup-Mockpit-via-Docker-Compose)
 - Using Mockpit:
   - Coming soon...
 - Creating Mocks:

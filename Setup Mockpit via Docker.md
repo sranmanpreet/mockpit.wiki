@@ -1,5 +1,3 @@
-# Setup Mockpit via Docker
-
 Mockpit Docker images are available on Docker Hub under [sranmanpreet](https://hub.docker.com/r/sranmanpreet).
 
 ## Download the Images

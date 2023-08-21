@@ -1,5 +1,3 @@
-# Setting up Mockpit
-
 Mockpit is a versatile web application built using Spring Boot and Angular. To start using it, you have three main options for setting it up:
 
 1. **Native Installation**: Run Mockpit just like you would run any Spring Boot and Angular web application. This method provides direct control over the application and its components.

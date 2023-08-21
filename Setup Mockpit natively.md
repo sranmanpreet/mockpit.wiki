@@ -1,5 +1,3 @@
-# Setup Mockpit Natively
-
 To run Mockpit natively, you need to have the following tools installed on your machine:
 
 - Java 11

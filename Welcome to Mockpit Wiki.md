@@ -1,5 +1,3 @@
-# Welcome to the Mockpit Wiki!
-
 Explore the documentation for **Mockpit**, the versatile and user-friendly REST API mock server designed to simplify the creation and management of mock APIs for developers. Whether you're testing your frontend application, developing new features, or need a temporary API, Mockpit has you covered.
 
 - [What is Mockpit?](https://github.com/sranmanpreet/mockpit/wiki/What-is-Mockpit): Discover the essence of Mockpit and its capabilities.

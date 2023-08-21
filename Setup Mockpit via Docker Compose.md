@@ -1,5 +1,3 @@
-# Setup Mockpit via Docker Compose
-
 Simplify the setup of Mockpit by utilizing Docker Compose, which streamlines the process of configuring the database and launching both `mockpit-server` and `mockpit-client` with a single command.
 
 Locate the `docker-compose.yml` file at the project's root directory. Customize this file according to your specific requirements.

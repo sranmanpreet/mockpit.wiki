@@ -4,7 +4,7 @@ Explore the documentation for **Mockpit**, the versatile and user-friendly REST 
 - [Setting up the application](https://github.com/sranmanpreet/mockpit/wiki/Setting-up-Mockpit): Get started with Mockpit through various setup methods:
   - [Native Installation](https://github.com/sranmanpreet/mockpit/wiki/Setup-Mockpit-natively): Install Mockpit directly on your system.
   - [Docker Installation](https://github.com/sranmanpreet/mockpit/wiki/Setup-Mockpit-via-Docker): Set up Mockpit using Docker.
-  - [Docker Compose Installation](https://github.com/sranmanpreet/mockpit/wiki/Setup-Mockpit-via-Docker): Configure Mockpit with Docker Compose.
+  - [Docker Compose Installation](https://github.com/sranmanpreet/mockpit/wiki/Setup-Mockpit-via-Docker-Compose): Configure Mockpit with Docker Compose.
 - [Using Mockpit](https://github.com/sranmanpreet/mockpit/wiki/Using-Mockpit)
   - [Homepage](https://github.com/sranmanpreet/mockpit/wiki/Using-Homepage)
   - [Mock Form](https://github.com/sranmanpreet/mockpit/wiki/Using-Mock-Form)

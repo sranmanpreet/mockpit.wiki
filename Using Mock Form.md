@@ -15,6 +15,9 @@ Assign a distinctive name to your mock. While this doesn't impact mock behavior,
 ## Description
 Provide a descriptive summary for the mock's purpose. Though it doesn't influence mock behavior, including details here assists both you and your colleagues in comprehending the mock's intent.
 
+## Inactive
+It allows users to temporarily disable a mock API without deleting it, ensuring precise control over mock availability for testing and development.
+
 ## Method
 Specify the HTTP method for which the mock's endpoint will respond.
 

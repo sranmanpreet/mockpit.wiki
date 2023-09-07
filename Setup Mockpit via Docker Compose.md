@@ -7,7 +7,7 @@ version: '3'
 services:
   mockpit-server:
     container_name: mockpit-server
-    image: sranmanpreet/mockpit-server:1.0.0-RELEASE
+    image: sranmanpreet/mockpit-server:<version>-RELEASE
     ports:
       - "8080:8080"
     depends_on:
@@ -20,7 +20,7 @@ services:
             }'
 
   mockpit-client:
-    image: sranmanpreet/mockpit-client:1.0.0-RELEASE
+    image: sranmanpreet/mockpit-client:<version>-RELEASE
     environment:
       backendUrl: http://localhost:8080
     ports:

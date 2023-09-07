@@ -44,7 +44,7 @@ mvn clean install -U
 ```
 Run the JAR using the following Java command:
    ```   
-   java -jar target/mockpit-1.0.0-RELEASE.jar
+   java -jar target/mockpit-<version>-RELEASE.jar
    ```
    
 By default, the server will be deployed at http://localhost:8080. You can change the port from the application configurations.
